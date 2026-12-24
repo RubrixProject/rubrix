@@ -214,6 +214,13 @@ def verify(ws: Workspace, options, report: Report) -> None:
     from . import advisories, deps, lock, setup
 
     setup.structure(ws, report)
+    # The license audit and the engine's graph tests run offline for all
+    # targets. A host build alone only downloads the host's dependencies.
+    for repo in ws.present("active"):
+        if repo.kind == "rust" and (repo.path / "Cargo.lock").is_file():
+            if not core.step(ws, report, repo.name, "fetch locked dependencies",
+                             ["cargo", "fetch", "--locked"], repo.path, timeout=600):
+                return
     deps.examine(ws, ws.present("active"), report)
     try:
         advisories.examine(ws, [r for r in ws.present("active") if r.kind == "rust"], report)

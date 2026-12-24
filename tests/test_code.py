@@ -1,6 +1,7 @@
 """Finding what a change affects, and the dependency rules."""
 import sys
 import unittest
+from unittest.mock import patch
 
 from support import HERE, SandboxTest, tearDownModule  # noqa: F401
 
@@ -57,6 +58,19 @@ class Affected(SandboxTest):
         for repo, version in (("base", "1.2.0"), ("app", "1.10.0")):
             self.box.write(f"{repo}/Cargo.lock", f'version = 4\n\n[[package]]\nname = "outside"\nversion = "{version}"\nsource = "registry+https://github.com/rust-lang/crates.io-index"\n')
         self.assertIn("in base: cargo update -p outside --precise 1.10.0", self.box.dev("deps")[1])
+
+
+class Verification(SandboxTest):
+    def test_fetch_failure_stops_before_offline_audit(self):
+        from devtool import cargo, core
+        self.box.write("base/Cargo.lock", "version = 4\n")
+        ws = core.Workspace(self.box.root / "workspace")
+        report = core.Report(as_json=True)
+        with patch.object(core, "step", return_value=False) as step, patch("devtool.deps.examine") as audit:
+            cargo.verify(ws, None, report)
+        step.assert_called_once_with(ws, report, "base", "fetch locked dependencies",
+                                     ["cargo", "fetch", "--locked"], self.box.root / "base", timeout=600)
+        audit.assert_not_called()
 
 
 class Licences(unittest.TestCase):

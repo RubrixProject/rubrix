@@ -20,6 +20,8 @@ Progress of the project as a whole is in [handbook/status.md](handbook/status.md
 
 ## In progress
 
+Full verification now fetches each locked workspace graph before running offline license and cross-target checks. A failed fetch stops verification with the repository and Cargo log.
+
 The rubrix entry point coordinates six independently buildable components, CI, Windows release tools and review evidence. [Status](handbook/status.md) and [release procedure](preview/README.md). The Phase 8 integration lock follows owner approval of the sensitive changes. The owner confirmed source, branding and Windows preview redistribution clearance on 24 December 2026. The website and Phase 9 reviews are outside this work.
 
 ## Next
