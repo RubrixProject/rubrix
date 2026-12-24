@@ -39,3 +39,5 @@ Administration, publication filtering and checksum failures are exercised agains
 The standalone demo now has a companion notice file. Review builds are signed with disposable test identities. Public upload requires reviewed source tags and the official game signer. The standalone formatter checks all local workspace members without following other repositories’ test dependencies.
 
 Phase 8 validation passed on the local Windows candidates, with unresolved external checks and one intermittent WARP failure recorded in the [verification record](handbook/phases/phase-8.md#verification-record).
+
+The initial public-compatible set uses the six independent root commits in `workspace.lock`. Run `python workspace/prepare.py --check` from the parent to reproduce it.
