@@ -19,6 +19,7 @@ class Administration(unittest.TestCase):
         self.owner={"role":"admin","state":"active"}
         self.repos=[]
         self.writes=[]
+        self.inherited = True
 
     def fake(self,method,endpoint,body=None):
         if method!="GET":
@@ -29,6 +30,8 @@ class Administration(unittest.TestCase):
         if endpoint.startswith("user/memberships/"): return self.owner
         if endpoint.startswith("orgs/RubrixProject/repos?"): return self.repos
         if endpoint.endswith("/branches/main"): return {}
+        if endpoint.endswith("/actions/permissions/selected-actions"):
+            return dict(github_owned_allowed=self.inherited, verified_allowed=False, patterns_allowed=[])
         if "/rulesets?" in endpoint: return []
         raise AssertionError(endpoint)
 
@@ -59,12 +62,22 @@ class Administration(unittest.TestCase):
             organization.configure("secure","7")
             rules=[body for method,path,body in self.writes if path.endswith("/rulesets")]
             self.assertEqual(len(rules),16)
+            self.assertFalse(any(path.endswith("/selected-actions") for _,path,_ in self.writes))
+            self.assertEqual(8, sum(1 for _,path,body in self.writes
+                                    if path.endswith("/actions/permissions") and body["sha_pinning_required"]))
             for _,endpoint,body in self.writes:
                 self.assertTrue(endpoint.startswith("repos/RubrixProject/"))
                 if endpoint.endswith("/protection"):
                     self.assertTrue(body["enforce_admins"])
                     self.assertFalse(body["allow_force_pushes"])
-                    self.assertIn("required",body["required_status_checks"]["contexts"])
+                    checks = body["required_status_checks"]["checks"]
+                    self.assertIn({"context":"required", "app_id":15368}, checks)
+                    self.assertTrue(all(c["app_id"] == 15368 for c in checks))
+            self.inherited = False
+            self.writes.clear()
+            organization.configure("secure","7")
+            policies = [body for _,path,body in self.writes if path.endswith("/selected-actions")]
+            self.assertEqual(policies, [dict(github_owned_allowed=True, verified_allowed=False, patterns_allowed=[])] * 8)
 
 
 class ReleaseInputs(unittest.TestCase):
