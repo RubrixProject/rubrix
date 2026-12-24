@@ -1,0 +1,154 @@
+{
+  "command": "render",
+  "ok": true,
+  "exit_code": 0,
+  "problems": [],
+  "steps": [
+    {
+      "subject": "sdk",
+      "step": "build arena",
+      "ok": true,
+      "seconds": 0.26,
+      "log": "build/logs/sdk-build-arena.log"
+    },
+    {
+      "subject": "engine",
+      "step": "build render",
+      "ok": true,
+      "seconds": 0.71,
+      "log": "build/logs/engine-build-render.log"
+    }
+  ],
+  "render": {
+    "backend": "dx12",
+    "card": "AMD Radeon RX 7600",
+    "cpu_ms": {
+      "median": 1.8831,
+      "p99": 4.1116
+    },
+    "driver": "32.0.32029.2010",
+    "frames": 2048,
+    "game": {
+      "argument": "units=5000",
+      "compile_ms": null,
+      "draw_ms": {
+        "median": 0.4412,
+        "p99": 0.8117
+      },
+      "letters": 0,
+      "prepare_ms": 593.0,
+      "shown": 5436,
+      "stage_ms": {
+        "median": 0.5473,
+        "p99": 0.9365
+      },
+      "tick_ms": {
+        "median": 0.703,
+        "p99": 1.025
+      },
+      "ticks": 2108
+    },
+    "gpu_ms": {
+      "median": 2.5332,
+      "p99": 2.6383
+    },
+    "layers": 12.8212890625,
+    "memory_mb": {
+      "on_card": 148.6,
+      "private": 263.3,
+      "private_inside": 256.6,
+      "shared": 17.0
+    },
+    "notes": [],
+    "objects": {
+      "all": 105436,
+      "drawn": 36566,
+      "levels": [
+        19957,
+        1795,
+        9349,
+        3540,
+        1251,
+        389,
+        285
+      ],
+      "too_much": 0,
+      "too_small": 1231
+    },
+    "optimised": true,
+    "particles": {
+      "drawn": 6688,
+      "effects_left_out": 0
+    },
+    "passes_ms": {
+      "blend": {
+        "median": 0.0191,
+        "p99": 0.022
+      },
+      "cull": {
+        "median": 0.0497,
+        "p99": 0.0508
+      },
+      "particles": {
+        "median": 0.0062,
+        "p99": 0.0133
+      },
+      "shadow": {
+        "median": 0.8186,
+        "p99": 0.8479
+      },
+      "surface": {
+        "median": 1.4661,
+        "p99": 1.5136
+      },
+      "tone": {
+        "median": 0.0762,
+        "p99": 0.0772
+      },
+      "upload": {
+        "median": 0.003,
+        "p99": 0.0033
+      }
+    },
+    "scene": "arena",
+    "scenery": "valley",
+    "seed": 1,
+    "shadows": [
+      {
+        "drawn": 16,
+        "layers": 3.021484375,
+        "too_much": 0,
+        "triangles": 1726
+      },
+      {
+        "drawn": 2122,
+        "layers": 4.0263671875,
+        "too_much": 0,
+        "triangles": 232684
+      },
+      {
+        "drawn": 21391,
+        "layers": 3.4951171875,
+        "too_much": 0,
+        "triangles": 714360
+      }
+    ],
+    "size": [
+      1920,
+      1080
+    ],
+    "sounds": {
+      "device": null,
+      "left_out": 8202,
+      "playing": 64
+    },
+    "start_ms": {
+      "first_picture": 620.9189,
+      "prepared": 488.5277,
+      "renderer": 575.6433,
+      "scene_built": 579.2621,
+      "scene_loaded": 612.3739
+    },
+    "triangles": 974796
+  }
+}

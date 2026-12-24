@@ -1,0 +1,112 @@
+# The map of the whole project, for tools. People and agents read handbook/repositories.md.
+schema = 1
+codename = "Rubrix"           # Display name. Keep the existing key for tools (D-0030).
+
+[toolchain]
+rust = "1.100.0"               # change it here, then run `dev bootstrap`
+components = ["rustfmt", "clippy"]
+targets = ["wasm32-unknown-unknown"]
+
+[github]
+org = "RubrixProject"
+base_url = "https://github.com"
+default_branch = "main"
+
+[storage]                      # limits in GB. A machine can override them in dev.local.toml
+build_warn = 12
+build_limit = 20
+task_warn = 8
+min_free = 40
+
+[ports]                        # each checkout gets its own block of ports for local servers
+base = 41000
+per_checkout = 100
+
+# state:      active  = exists and is cloned by `dev bootstrap`
+#             local   = exists, never gets a remote
+#             community = optional organization material outside the runtime lock
+#             planned = described only. `dev repo new <name>` creates it
+# depends_on: the only repositories it may use through Cargo paths
+
+[repos.workspace]
+state = "active"
+kind = "python"
+purpose = "Handbook, repository map, and the dev tool that runs everything locally"
+licence = "MIT OR Apache-2.0 for code and tooling"
+depends_on = []
+
+[repos.".github"]
+state = "community"
+kind = "files"
+purpose = "Shared profile and contribution policies, independent of the runtime lock"
+licence = "CC-BY-4.0 for text, reserved product marks"
+depends_on = []
+
+[repos.contracts]
+state = "active"
+kind = "rust"
+purpose = "Interfaces shared by two or more repositories: specifications, types and test data"
+licence = "MIT OR Apache-2.0 for code"
+depends_on = []
+
+[repos.sdk]
+state = "active"
+kind = "rust"
+purpose = "What a game links against: tables, game loop, macros, and small sample games"
+licence = "MIT OR Apache-2.0 for code, 0BSD for samples"
+depends_on = ["contracts"]
+
+[repos.engine]
+state = "active"
+kind = "rust"
+purpose = "Everything that runs a game: sandboxed runtime, simulation, physics, renderer, audio, networking, player and server"
+licence = "AGPL-3.0-only for code"
+depends_on = ["contracts", "sdk"]
+
+[repos.studio]
+state = "active"
+kind = "rust"
+starts = "Phase 5"
+purpose = "Creating games: headless authoring core, asset pipeline, creator command line, AI access and the Studio window"
+licence = "AGPL-3.0-only for code, 0BSD for example scripts and CC0-1.0 for their original game assets"
+depends_on = ["contracts", "sdk", "engine"]
+
+[repos.launcher]
+state = "active"
+kind = "rust"
+starts = "Phase 7"
+purpose = "Rubrix Launcher, local libraries, package delivery, and independent hosting"
+licence = "AGPL-3.0-only for code"
+depends_on = ["contracts", "engine"]
+
+[repos.games]
+state = "active"
+kind = "rust"
+starts = "Phase 8"
+purpose = "Demo game and larger samples, built only with the public tools"
+licence = "0BSD for code, CC0-1.0 for original demo art"
+depends_on = ["contracts", "sdk"]
+
+[repos.hub]
+state = "planned"
+kind = "rust"
+starts = "after the prototype decision (Phase 8)"
+purpose = "One program for the website, catalogue, accounts and downloads that anyone can host"
+licence = "AGPL-3.0-or-later"
+depends_on = ["contracts"]
+
+[repos.docs]
+state = "planned"
+kind = "files"
+starts = "first public release"
+purpose = "Documentation site for game creators and server hosts"
+licence = "CC BY 4.0"
+depends_on = []
+
+[repos.blender-addon]
+state = "planned"
+kind = "python"
+starts = "after Phase 5"
+purpose = "Blender export that talks to our tools through files and commands only"
+licence = "GPL-3.0-or-later"
+depends_on = []

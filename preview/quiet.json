@@ -1,0 +1,1418 @@
+{
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12400F, Windows 11",
+  "module": "c5fe654b10764b51fcb1cf04901c0ea03cb43c5ab332769dd21d3f9b98dd9c0b",
+  "bench": [
+    "03089b63f05fe76178d6a2a1b4166718986f8211ee1af2013650912a97b32069",
+    "3fac4929166bd148d815cb3e9e22c915d0eb695ce378e5663fab688c43f8df1e"
+  ],
+  "runs": [
+    {
+      "pair": 0,
+      "phase": 6,
+      "busy_pct": 4.3,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 1.7709,
+          "p99": 2.1859,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.2133,
+          "p99": 1.5841,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.2263,
+          "p99": 0.3368,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 13.7261,
+          "p99": 15.8487,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.1703,
+          "p99": 0.1953,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 0,
+      "phase": 7,
+      "busy_pct": 5.2,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 1.8079,
+          "p99": 2.1938,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.2656,
+          "p99": 1.503,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.225,
+          "p99": 0.38,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 14.5227,
+          "p99": 15.5275,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.1699,
+          "p99": 0.1967,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 1,
+      "phase": 7,
+      "busy_pct": 3.7,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 1.7617,
+          "p99": 2.1439,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.2243,
+          "p99": 1.4227,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.2305,
+          "p99": 0.3743,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 14.897,
+          "p99": 16.0375,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.1718,
+          "p99": 0.2027,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 1,
+      "phase": 6,
+      "busy_pct": 3.2,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 2.1498,
+          "p99": 2.9477,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.2981,
+          "p99": 1.6555,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.2535,
+          "p99": 0.3689,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 14.52,
+          "p99": 15.683,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.1718,
+          "p99": 0.1962,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 2,
+      "phase": 6,
+      "busy_pct": 5.6,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 1.8072,
+          "p99": 2.2859,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.2107,
+          "p99": 1.5436,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.2262,
+          "p99": 0.3414,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 14.0913,
+          "p99": 15.4711,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.1691,
+          "p99": 0.1892,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 2,
+      "phase": 7,
+      "busy_pct": 3.8,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 2.0209,
+          "p99": 2.4104,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.1902,
+          "p99": 1.5116,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.2253,
+          "p99": 0.3644,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 13.8171,
+          "p99": 15.239,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.1724,
+          "p99": 0.2009,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 3,
+      "phase": 7,
+      "busy_pct": 7.3,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 1.7671,
+          "p99": 2.2536,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.1052,
+          "p99": 1.4232,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.2243,
+          "p99": 0.3351,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 14.5983,
+          "p99": 15.6611,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.1704,
+          "p99": 0.1918,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 3,
+      "phase": 6,
+      "busy_pct": 3.1,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 1.7858,
+          "p99": 2.1647,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.1547,
+          "p99": 1.4019,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.2267,
+          "p99": 0.3049,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 14.4609,
+          "p99": 15.6175,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.1729,
+          "p99": 0.1983,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 4,
+      "phase": 6,
+      "busy_pct": 4.2,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 2.1004,
+          "p99": 2.4391,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.2141,
+          "p99": 1.4451,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.2271,
+          "p99": 0.3311,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 14.3445,
+          "p99": 16.0135,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.171,
+          "p99": 0.1897,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 4,
+      "phase": 7,
+      "busy_pct": 6.3,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 2.1518,
+          "p99": 2.5573,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.2435,
+          "p99": 1.5453,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.2259,
+          "p99": 0.3522,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 13.9417,
+          "p99": 15.3255,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.173,
+          "p99": 0.1955,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 5,
+      "phase": 7,
+      "busy_pct": 6.8,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 1.7564,
+          "p99": 2.1897,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.0589,
+          "p99": 1.456,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.2251,
+          "p99": 0.3102,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 14.2598,
+          "p99": 15.7975,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.1696,
+          "p99": 0.1904,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 5,
+      "phase": 6,
+      "busy_pct": 6.7,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 2.0803,
+          "p99": 2.4331,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.2304,
+          "p99": 1.3949,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.2276,
+          "p99": 0.3374,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 14.363,
+          "p99": 15.3523,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.1697,
+          "p99": 0.1903,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 6,
+      "phase": 6,
+      "busy_pct": 4.9,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 2.0388,
+          "p99": 2.5908,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.0883,
+          "p99": 1.5296,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.2255,
+          "p99": 0.3317,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 14.1252,
+          "p99": 15.8246,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.171,
+          "p99": 0.1924,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 6,
+      "phase": 7,
+      "busy_pct": 5.1,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 2.0892,
+          "p99": 2.411,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.1953,
+          "p99": 1.4125,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.2267,
+          "p99": 0.3253,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 14.7362,
+          "p99": 15.9661,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.1752,
+          "p99": 0.1926,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 7,
+      "phase": 7,
+      "busy_pct": 3.8,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 2.3132,
+          "p99": 2.7764,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.1511,
+          "p99": 1.4589,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.2457,
+          "p99": 0.4223,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 13.948,
+          "p99": 15.8566,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.1735,
+          "p99": 0.2035,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 7,
+      "phase": 6,
+      "busy_pct": 13.0,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 2.0777,
+          "p99": 2.4291,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.1905,
+          "p99": 1.3696,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.222,
+          "p99": 0.3425,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 14.8911,
+          "p99": 15.8565,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.1737,
+          "p99": 0.1976,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 8,
+      "phase": 6,
+      "busy_pct": 16.9,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 2.0014,
+          "p99": 2.4497,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.1245,
+          "p99": 1.5167,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.2253,
+          "p99": 0.4524,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 14.7264,
+          "p99": 15.9381,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.1844,
+          "p99": 0.2206,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 8,
+      "phase": 7,
+      "busy_pct": 3.7,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 1.7854,
+          "p99": 2.2518,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.2202,
+          "p99": 1.5077,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.2262,
+          "p99": 0.362,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 14.2387,
+          "p99": 15.9404,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.1719,
+          "p99": 0.1998,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 9,
+      "phase": 7,
+      "busy_pct": 3.6,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 1.8129,
+          "p99": 2.2687,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.2501,
+          "p99": 1.5188,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.2313,
+          "p99": 0.3526,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 13.9783,
+          "p99": 15.3209,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.1708,
+          "p99": 0.1958,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 9,
+      "phase": 6,
+      "busy_pct": 6.2,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 1.7295,
+          "p99": 2.0785,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.1341,
+          "p99": 1.4702,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.2288,
+          "p99": 0.3429,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 14.3111,
+          "p99": 15.4773,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.1692,
+          "p99": 0.1888,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 10,
+      "phase": 6,
+      "busy_pct": 4.3,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 1.995,
+          "p99": 2.4484,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.0953,
+          "p99": 1.5447,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.2263,
+          "p99": 0.3078,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 14.2323,
+          "p99": 15.6393,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.1717,
+          "p99": 0.1921,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 10,
+      "phase": 7,
+      "busy_pct": 4.1,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 2.0248,
+          "p99": 2.4511,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.1754,
+          "p99": 1.5033,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.2249,
+          "p99": 0.3347,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 15.0931,
+          "p99": 15.7443,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.1717,
+          "p99": 0.1956,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 11,
+      "phase": 7,
+      "busy_pct": 2.7,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 2.08,
+          "p99": 2.4886,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.2357,
+          "p99": 1.4946,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.224,
+          "p99": 0.335,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 13.8741,
+          "p99": 16.2786,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.1713,
+          "p99": 0.1923,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 11,
+      "phase": 6,
+      "busy_pct": 6.4,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 2.1323,
+          "p99": 2.3544,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.2044,
+          "p99": 1.4638,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.2289,
+          "p99": 0.3418,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 14.0664,
+          "p99": 15.4799,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.171,
+          "p99": 0.2001,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 12,
+      "phase": 6,
+      "busy_pct": 2.8,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 1.7443,
+          "p99": 2.1375,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.0908,
+          "p99": 1.5627,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.2262,
+          "p99": 0.325,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 14.3861,
+          "p99": 15.5651,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.1724,
+          "p99": 0.1912,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 12,
+      "phase": 7,
+      "busy_pct": 4.5,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 1.6643,
+          "p99": 2.0412,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.0793,
+          "p99": 1.4168,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.224,
+          "p99": 0.3186,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 14.5034,
+          "p99": 15.675,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.1776,
+          "p99": 0.2029,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 13,
+      "phase": 7,
+      "busy_pct": 5.7,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 2.0599,
+          "p99": 2.3152,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.211,
+          "p99": 1.4548,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.2306,
+          "p99": 0.3247,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 14.0807,
+          "p99": 15.4291,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.1741,
+          "p99": 0.1928,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 13,
+      "phase": 6,
+      "busy_pct": 2.4,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 1.7722,
+          "p99": 2.082,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.1904,
+          "p99": 1.3811,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.2309,
+          "p99": 0.3449,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 14.3742,
+          "p99": 15.3911,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.1836,
+          "p99": 0.2047,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 14,
+      "phase": 6,
+      "busy_pct": 4.2,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 1.9917,
+          "p99": 2.5573,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.068,
+          "p99": 1.4482,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.2261,
+          "p99": 0.3397,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 14.7709,
+          "p99": 15.8933,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.1854,
+          "p99": 0.2026,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 14,
+      "phase": 7,
+      "busy_pct": 2.7,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 1.6912,
+          "p99": 2.2295,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.0539,
+          "p99": 1.4918,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.2262,
+          "p99": 0.3206,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 14.6209,
+          "p99": 15.4485,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.1724,
+          "p99": 0.1907,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 15,
+      "phase": 7,
+      "busy_pct": 4.1,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 2.0812,
+          "p99": 2.3824,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.2272,
+          "p99": 1.4434,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.223,
+          "p99": 0.3569,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 13.695,
+          "p99": 15.4473,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.1712,
+          "p99": 0.1892,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    },
+    {
+      "pair": 15,
+      "phase": 6,
+      "busy_pct": 5.0,
+      "measurements": {
+        "checkpoint reload into changed code": {
+          "median": 1.7765,
+          "p99": 2.1993,
+          "unit": "ms"
+        },
+        "checkpoint restore": {
+          "median": 1.187,
+          "p99": 1.4088,
+          "unit": "ms"
+        },
+        "checkpoint save": {
+          "median": 0.2279,
+          "p99": 0.2863,
+          "unit": "ms"
+        },
+        "checkpoint size": {
+          "median": 8.1265,
+          "unit": "MB"
+        },
+        "code arena cache entry": {
+          "median": 296.0,
+          "unit": "KB"
+        },
+        "code arena compile": {
+          "median": 14.4253,
+          "p99": 15.5979,
+          "unit": "ms"
+        },
+        "code arena load from cache": {
+          "median": 0.1712,
+          "p99": 0.1909,
+          "unit": "ms"
+        },
+        "code arena module": {
+          "median": 102.0,
+          "unit": "KB"
+        }
+      }
+    }
+  ]
+}

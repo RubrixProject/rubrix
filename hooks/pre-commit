@@ -1,0 +1,4 @@
+#!/bin/sh
+# Set up by `dev bootstrap` (core.hooksPath). The checks are in tool/devtool/hygiene.py.
+case "$(uname -s)" in MINGW* | MSYS* | CYGWIN*) default=python ;; *) default=python3 ;; esac
+exec "${DEV_PYTHON:-$default}" "$(dirname "$0")/../tool/dev.py" hook pre-commit "$@"

@@ -1,0 +1,4 @@
+#!/bin/sh
+# Installed by `dev bootstrap` from workspace/root.
+case "$(uname -s)" in MINGW* | MSYS* | CYGWIN*) default=python ;; *) default=python3 ;; esac
+exec "${DEV_PYTHON:-$default}" "$(dirname "$0")/workspace/tool/dev.py" "$@"

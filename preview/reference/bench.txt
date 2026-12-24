@@ -1,0 +1,43 @@
+ok    sdk: build samples (0.3 s)
+ok    engine: build programs (1.5 s)
+scenario                                      median  p99     unit   stored  change
+bodies among 1000 solids, 1 threads           1.945   2.664   ms     2.080   -6%
+bodies among 1000 solids, 1 threads, awake    457                    457     +0%
+bodies among 100000 solids, 1 threads         2.114   2.889   ms     2.100   +1%
+bodies among 100000 solids, 1 threads, awake  459                    459     +0%
+bodies among 100000 solids, 2 threads         1.502   1.914   ms     1.616   -7%
+bodies among 100000 solids, 2 threads, awake  459                    459     +0%
+bodies among 100000 solids, 4 threads         1.494   2.049   ms     1.512   -1%
+bodies among 100000 solids, 4 threads, awake  459                    459     +0%
+bodies among 100000 solids, 6 threads         1.414   1.576   ms     1.503   -6%
+bodies among 100000 solids, 6 threads, awake  459                    459     +0%
+checkpoint reload into changed code           1.988   2.638   ms     2.156   -8%
+checkpoint restore                            1.099   1.275   ms     1.287   -15%
+checkpoint save                               0.226   0.311   ms     0.256   -11%
+checkpoint size                               8.127           MB     8.127   +0%
+code arena cache entry                        296             KB     296     +0%
+code arena compile                            14.794  16.330  ms     15.480  -4%
+code arena load from cache                    0.170   0.196   ms     0.173   -2%
+code arena module                             102             KB     101     +1%
+memory arena 20000                            8.127           MB     8.127   +0%
+memory arena 5000                             2.949           MB     2.949   +0%
+process counter private                       3.699           MB     3.719   -1%
+process counter resident                      8.139           MB     8.241   -1%
+process messages of a tick                    0.047   1.470   ms     0.048   -0%
+process replaced with a checkpoint            19.904  20.660  ms     22.005  -10%
+process start, cached                         75.617  79.029  ms     79.406  -5%
+process start, compiling                      105     106     ms     108     -3%
+ratio arena 20000 development to native       1.236           times  1.268   -3%
+ratio arena 20000 sandboxed to native         1.153           times  1.189   -3%
+ratio arena 5000 development to native        1.266           times  1.265   +0%
+ratio arena 5000 sandboxed to native          1.164           times  1.154   +1%
+solids 1000 first tick                        4.323           ms     4.859   -11%
+solids 1000 memory                            0.057           MB     0.057   +0%
+solids 100000 first tick                      24.216          ms     28.158  -14%
+solids 100000 memory                          1.376           MB     13.713  -90%
+tick arena 20000 development                  2.884   3.961   ms     3.114   -7%
+tick arena 20000 native                       2.333   3.087   ms     2.454   -5%
+tick arena 20000 sandboxed                    2.689   3.843   ms     2.919   -8%
+tick arena 5000 development                   0.705   1.054   ms     0.721   -2%
+tick arena 5000 native                        0.556   0.795   ms     0.570   -2%
+tick arena 5000 sandboxed                     0.648   0.955   ms     0.657   -1%

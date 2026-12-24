@@ -1,0 +1,254 @@
+# One approved version of every direct third-party dependency, for all repositories.
+#
+# - A repository lists a dependency in its root Cargo.toml under [workspace.dependencies]
+#   with exactly the version written here. `dev deps` compares them.
+# - A new dependency is added here first, in the same change.
+# - "adopted = false" means: chosen by the research, not used by any repository yet.
+#   Check for a newer release within the policy before the first use.
+# - Policy (D-0026): exact versions, one update window a month, security fixes at once.
+
+[wasmtime]
+version = "=48.0.12"
+default-features = false
+adopted = true
+decision = "D-0003"
+note = "Long-term release. Stay on 48.0.x, never below 48.0.12"
+
+[bytemuck]
+version = "=1.25.2"
+adopted = true
+note = "Safe conversion between records and bytes, so that contracts and SDK need no unsafe code"
+
+[glam]
+version = "=0.34.3"
+default-features = false
+adopted = true
+decision = "D-0028"
+note = "Vectors for game authors. Feature libm: the same result in a module, in a native build and on every computer"
+
+[blake3]
+version = "=1.8.9"
+default-features = false
+adopted = true
+decision = "D-0028"
+
+[memchr]
+version = "=2.8.4"
+adopted = true
+note = "Used by Wasmtime. Listed only so that all crates agree on its features, see engine/crates/runtime/Cargo.toml"
+
+[rustc-demangle]
+version = "=0.1.28"
+adopted = true
+note = "Readable names of functions in error messages. Instead of Wasmtime's feature demangle, which also brings one for C++"
+
+[windows-sys]
+version = "=0.61.2"
+adopted = true
+decision = "D-0006"
+note = "Same version as Wasmtime uses, so it is compiled once"
+
+[log]
+version = "=0.4.35"
+adopted = true
+note = "To hear from wgpu which shaders it translates (engine/crates/gpu/src/ready.rs). It is in every program with wgpu anyway"
+
+[tracing]
+version = "=0.1.45"
+default-features = false
+adopted = true
+note = "Log events of libraries. See handbook/engineering/rust.md"
+
+[serde_json]
+version = "=1.0.157"
+adopted = true
+note = "Reports of dev run and dev bench. Not in the runtime or in games"
+
+# Macros of the SDK. serde and bytemuck use the same versions.
+[syn]
+version = "=3.0.10"
+adopted = true
+[quote]
+version = "=1.0.47"
+adopted = true
+[proc-macro2]
+version = "=1.0.107"
+adopted = true
+
+[wat]
+version = "=1.264.0"
+adopted = true
+note = "Tests only: hostile modules written as text"
+
+[wgpu]
+version = "=31.0.1"
+default-features = false
+adopted = true
+decision = "D-0009"
+note = "Features std, dx12, vulkan, wgsl. Only the crate engine/crates/gpu may use it"
+
+[windows]
+version = "=0.62.2"
+default-features = false
+adopted = true
+note = "Same version as wgpu uses, so it is compiled once. Asks Windows how much memory of the graphics card we use, and opens the dialogs for files (engine/crates/window)"
+
+[png]
+version = "=0.18.1"
+adopted = true
+note = "Reads images of assets, writes pictures of the renderer"
+
+[gltf]
+version = "=1.4.1"
+default-features = false
+adopted = true
+decision = "D-0028"
+note = "Only its data types. Its own check of a file panics on damaged ones, see engine/docs/import.md"
+
+[meshopt]
+version = "=0.7.0"
+adopted = true
+decision = "D-0028"
+note = "Levels of detail, order of triangles. C++, compiled by us. Never in a player or a server"
+
+[intel_tex_2]
+version = "=0.5.0"
+adopted = true
+decision = "D-0028"
+note = "BC7 and BC5. Brings compiled code of Intel's ISPC kernels. Never in a player or a server"
+
+[zune-jpeg]
+version = "=0.5.15"
+adopted = true
+note = "Reads JPEG images of assets. 0.5.17 was a week old when we chose, with much new code"
+
+[rapier3d]
+version = "=0.36.1"
+adopted = true
+decision = "D-0011"
+note = "Bodies. Only in the crate physics. Brings glam 0.33 beside ours. The feature enhanced-determinism cannot be combined with simd8. Its rstar is replaced by an empty crate of ours, because it brings a heapless with known vulnerabilities"
+
+[tokio]
+version = "=1.54.2"
+default-features = false
+adopted = true
+note = "Runtime for one shared QUIC endpoint in transport"
+
+[rcgen]
+version = "=0.14.12"
+default-features = false
+adopted = true
+note = "Temporary self-signed certificate for independent servers"
+
+[getrandom]
+version = "=0.4.4"
+adopted = true
+note = "Operating system randomness for session return tokens"
+
+[quinn]
+version = "=0.11.12"
+default-features = false
+adopted = true
+decision = "D-0012"
+
+[egui]
+version = "=0.38.1"
+default-features = false
+adopted = true
+decision = "D-0015"
+note = "Panels of Rubrix Studio. We paint its triangles ourselves (engine/crates/panels), because egui-wgpu 0.38 needs wgpu 30. Without its own fonts: Studio brings one"
+
+[bevy_ecs]
+version = "=0.20.1"
+default-features = false
+adopted = false
+decision = "D-0008"
+note = "Optional, inside a game module only"
+
+[winit]
+version = "=0.30.13"
+default-features = false
+adopted = true
+decision = "D-0013"
+note = "Windows, keys and mouse. Only in engine/crates/window. 0.31 was a beta in December 2026"
+
+[gilrs]
+version = "=0.11.2"
+default-features = false
+adopted = true
+decision = "D-0013"
+note = "Gamepads. Only in engine/crates/window. Feature wgi: hears a gamepad only while the window has the focus"
+
+# Below: chosen by major or minor version. Pin an exact version here at the first use.
+[cpal]
+version = "=0.18.2"
+adopted = true
+decision = "D-0028"
+note = "Sound devices. Only in the crate sound, never in a server (D-0013)"
+[kira]
+version = "=0.12.6"
+adopted = true
+decision = "D-0028"
+note = "Mixer. Only in the crate sound, without its own way to devices, which panics when one disappears at a bad moment. Its triple_buffer (MPL-2.0) is replaced by our own crate"
+[ab_glyph]
+version = "=0.2.33"
+default-features = false
+adopted = true
+decision = "D-0028"
+note = "Outlines of letters. Only in the crate words. parley takes over when games get boxes with text"
+[taffy]
+version = "0.17"
+adopted = false
+[parley]
+version = "0.14"
+adopted = false
+[axum]
+version = "0.8"
+adopted = false
+[rmcp]
+version = "=3.15.0"
+adopted = true
+default-features = false
+note = "Official MCP server over standard streams, without HTTP"
+
+[schemars]
+version = "=1.2.3"
+adopted = true
+note = "Generate operation descriptions from the checked Rust types used by the CLI and Studio"
+
+[serde]
+version = "=1.0.230"
+adopted = true
+note = "Typed editable and cooked scene contracts. Already used by serde_json"
+
+[postcard]
+version = "=1.2.0"
+adopted = true
+default-features = false
+note = "Compact local scene and asset caches. alloc only, no heapless or new runtime services"
+
+[base64]
+version = "=0.23.1"
+adopted = true
+default-features = false
+note = "Encode bounded PNG previews for MCP content blocks"
+[ring]
+version = "=0.17.14"
+adopted = true
+note = "Ed25519 for creator signatures. Already used by the QUIC stack."
+[ureq]
+version = "=3.5.2"
+default-features = false
+adopted = true
+note = "Bounded range reads on the download worker with rustls. No cookies or decompression."
+
+[velopack]
+version = "1.2"
+adopted = false
+
+# Licences a dependency of our permissively licensed repositories may have.
+[policy]
+allowed_licences = [
+  "MIT", "MIT-0", "Apache-2.0", "Apache-2.0 WITH LLVM-exception", "BSD-2-Clause", "BSD-3-Clause", "ISC", "Zlib",
+  "0BSD", "BSL-1.0", "CC0-1.0", "Unlicense", "Unicode-3.0", "Unicode-DFS-2016", "CDLA-Permissive-2.0", "NCSA",
+]
