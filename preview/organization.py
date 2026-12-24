@@ -14,7 +14,7 @@ REPOS = {
                ["rubrix","level-editor","rust","mcp","game-development"]),
     "launcher": ("Rubrix Launcher. Install portable games, play offline and host independent rooms.",
                  ["rubrix","game-launcher","self-hosted","rust"]),
-    "sdk": ("rubrix-sdk. Rust game APIs, macros and examples for WebAssembly.",
+    "sdk": ("rubrix-sdk. Rust and WebAssembly game APIs and macros under MIT OR Apache-2.0. Reusable sample code under 0BSD.",
             ["rubrix","rust","sdk","webassembly"]),
     "contracts": ("Versioned Rubrix interfaces, schemas, file formats and compatibility fixtures.",
                   ["rubrix","rust","protocol","specification"]),
@@ -87,13 +87,18 @@ def configure(stage, identity):
                                  allow_auto_merge=False))
         api("PUT",endpoint+"/topics",dict(names=topics))
         api("PUT",endpoint+"/private-vulnerability-reporting")
-        api("PUT",endpoint+"/actions/permissions",dict(enabled=True,allowed_actions="selected"))
-        api("PUT",endpoint+"/actions/permissions/selected-actions",dict(github_owned_allowed=True,
-                            verified_allowed=False,patterns_allowed=[]))
+        api("PUT",endpoint+"/actions/permissions",dict(enabled=True,allowed_actions="selected",sha_pinning_required=True))
+        # Writing an inherited organization policy again returns HTTP 409.
+        path=endpoint+"/actions/permissions/selected-actions"
+        policy=dict(github_owned_allowed=True, verified_allowed=False, patterns_allowed=[])
+        if api("GET",path)!=policy:
+            api("PUT",path,policy)
         api("PUT",endpoint+"/actions/permissions/workflow",dict(default_workflow_permissions="read",
                              can_approve_pull_request_reviews=name not in (".github","contracts")))
         contexts=["required"] if name==".github" else ["required","review/sensitive"]
-        api("PUT",endpoint+"/branches/main/protection",dict(required_status_checks=dict(strict=True,contexts=contexts),
+        # Only the GitHub Actions app can satisfy the required checks.
+        checks=[dict(context=context,app_id=15368) for context in contexts]
+        api("PUT",endpoint+"/branches/main/protection",dict(required_status_checks=dict(strict=True,checks=checks),
             enforce_admins=True,restrictions=None,required_pull_request_reviews=dict(dismiss_stale_reviews=True,
             required_approving_review_count=0),allow_force_pushes=False,allow_deletions=False,
             required_conversation_resolution=True))

@@ -14,7 +14,7 @@ Start in an empty parent directory. Use the same procedure with the name of any 
     git switch -c improve-camera
     cargo test --locked --workspace
 
-The helper fetches the exact commit of contracts and SDK, checks the local Git state and runs format, lint, build and test commands. It never resets an existing checkout. It writes build products to target. Run `python prepare.py` without --check for sources alone. Rust-only third-party versions come from that repository's Cargo.lock. Offline work uses `cargo test --locked --offline --workspace` after the initial fetch.
+The helper fetches the exact commit of contracts and SDK, checks the local Git state and runs format, lint, build and test commands. It never resets an existing checkout. It writes build products to target. Run `python prepare.py` without --check for sources alone. Rust-only third-party versions come from that repository's Cargo.lock. Before disconnecting, run `cargo fetch --locked` in each dependency workspace to include non-host targets. Full verification does this automatically before checking licenses and offline dependency trees. Use `CARGO_NET_OFFLINE=true` to keep nested Cargo calls offline too.
 
 A Studio checkout needs the Engine libraries and helpers, contracts, and the SDK explorer module. Launcher consumes Engine tool libraries and contracts, with no build-time SDK dependency. Its trusted runtime comes from a separate Engine build. SDK uses contracts only. Games directly link SDK with contracts transitively. They use Studio and Launcher executables only for the end-to-end demonstrations. [Repository map](../repositories.md)
 
