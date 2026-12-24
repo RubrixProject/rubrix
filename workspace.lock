@@ -4,7 +4,7 @@
 [revisions]
 contracts = "5541d5a0c9bae29b22f12dc9e982175faa829efc"
 sdk = "461988a9ba9ffd9adb4d62f2948d19d4f0bcdd40"
-engine = "5132c57cdf08f3b755d17672e54565e9fedeb8f3"
-studio = "8cf87732b0bc5dfd3573225be6eb6872538f6aff"
-launcher = "cebca7565058c846d4b4dc10320677b51bc7af7f"
+engine = "cf421c28b47a8777e6e01ad3fd398efbf9f46a13"
+studio = "f4a8186a35ab8a4f467a70e373165721bc4242c1"
+launcher = "11efbe00c5e0e2a412e577fea4ab84002cc424b6"
 games = "6e9f7a72391377e7af331b15c79619dd42cea016"

@@ -44,4 +44,4 @@ The standalone demo now has a companion notice file. Review builds are signed wi
 
 Phase 8 validation passed on the local Windows candidates, with unresolved external checks and one intermittent WARP failure recorded in the [verification record](handbook/phases/phase-8.md#verification-record).
 
-The initial public-compatible set uses the six independent root commits in `workspace.lock`. Run `python workspace/prepare.py --check` from the parent to reproduce it.
+The integration lock now includes the [Engine test fixes](https://github.com/RubrixProject/engine/pull/1) and the matching [Studio](https://github.com/RubrixProject/studio/pull/1) and [Launcher](https://github.com/RubrixProject/launcher/pull/1) pins. Contracts, SDK and games keep their earlier revisions. Run `python workspace/prepare.py --check` from the parent to reproduce the set.
